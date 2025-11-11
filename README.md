@@ -2,6 +2,8 @@
 
 An AI-powered analytics agent that transforms natural language questions into actionable sales insights with automated visualizations.
 
+**Access here:** https://conversational-sales-intelligence.streamlit.app
+
 ## The Problem
 
 Sales teams and analysts need rapid access to data insights but often lack SQL expertise or time to manually create queries and visualizations.
